@@ -1,0 +1,7 @@
+Open-Review
+============
+
+>The place you go to dunk over corrupted game companies.
+
+OSB is a website dedicated to expose and criticize things said and done by game companies. The principle is simple: You **find an existing article** of your most favourite/despised company to talk about and start to write your own article. The reviewer can take quotes by **highliting** lines and sentences within the article and making them **correspond** with the titles or subtitles of the review.
+
