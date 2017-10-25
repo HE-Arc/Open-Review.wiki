@@ -20,4 +20,4 @@ The interface is composed of two parts:
 WebSite mock-up
 -------------------------
 
-![Open-Review](https://imgur.com/tid2HVQ)
+![Open review](https://i.imgur.com/tid2HVQ.png)
