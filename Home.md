@@ -19,5 +19,6 @@ The interface is composed of two parts:
 
 WebSite mock-up
 -------------------------
+Old mock-up of the website. Might differ from the final product
 
 ![Open review](https://i.imgur.com/tid2HVQ.png)
